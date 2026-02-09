@@ -1,0 +1,35 @@
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace / build cache
+/bin/
+/build/
+/dist/
+
+# Go coverage
+coverage.out
+coverage*.txt
+
+# Go temporary files
+*.log
+*.tmp
+
+# Editor / OS junk
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.*
+
+# Debug
+__debug_bin
